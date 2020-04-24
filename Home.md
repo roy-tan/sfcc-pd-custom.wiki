@@ -28,6 +28,6 @@ Below is a list of custom components and enhancements for Page Designer of Sales
 * Weather-based Layout
 <br>Layout which reads current temperature from location of browser and allows components to be included based on the temperature settings
 
-##Enhancements
+## Enhancements
 * Home Page - If a page has the id defined as **homepage**, it will be used as the default page when it is published such that user will be redirected to when clicking on Storefront in BM
 * Category Page - If a page is named with the following convention **clp-**_categoryId_, it will act as the page for the respective _categoryId_ specified on the storefront catalog
