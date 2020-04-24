@@ -1,4 +1,7 @@
 Below is a list of custom components created for Page Designer of Salesforce B2C Commerce Cloud
+### Guided Sell Assets
+* Answer
+* Submit
 ### Guided Sell Layouts
 * Form
 * Question
