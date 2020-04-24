@@ -1,4 +1,3 @@
-Below is a list of custom components and enhancements for Page Designer of Salesforce B2C Commerce Cloud
 ## List of custom components
 ### Guided Sell Assets
 * Answer
