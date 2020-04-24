@@ -1,3 +1,12 @@
+Table of Contents
+=================
+* [List of custom components](#list-of-custom-components)
+  * [Guided Sell Assets](#guided-sell-assets)
+  * [Guided Sell Layouts](#guided-sell-layouts)
+  * [Custom Assets](#custom-assets)
+  * [Custom Layouts](#custom-layouts)
+* [Enhancements](#enhancements)
+
 ## List of custom components
 ### Guided Sell Assets
 * Answer
