@@ -41,5 +41,4 @@ Table of Contents
 * Category Page - If a page is named with the following convention **clp-**_categoryId_, it will act as the page for the respective _categoryId_ specified on the storefront catalog
 
 ## Custom Components Details
-*Vimeo Video Component
-ID: required (this is the video ID from Vimeo: e.g. https://vimeo.com/video/342333493 gives "342333493" as an ID.
+* Vimeo Video Component: Enables you to place a page wide video on your layout/page and has a number of options to configure such as autoplay, sound, controls (play/pause button) but also the ability to display up to 3 buttons that link to something of your preference so you can make the video actionable. Minimum need to configure is an ID. This requires the video ID from Vimeo such as "342333493" which comes from this URL https://vimeo.com/video/342333493.
