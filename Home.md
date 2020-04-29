@@ -28,7 +28,7 @@ Table of Contents
 * Title Scene
 * Video
 * Youtube Video
-* Vimeo Video
+* [Vimeo Video](https://github.com/roy-tan/sfcc-pd-custom/wiki#vimeo-video-component)
 
 ### Custom Layouts
 * Custom - 1 Row Full Width
