@@ -33,6 +33,8 @@ Table of Contents
 ### Custom Layouts
 * Custom - 1 Row Full Width
 * Custom - Story
+* Display Top Visible Component
+<br>Used to display a default component if other components that use targeting are not triggered
 * Weather-based Layout
 <br>Layout which reads current temperature from location of browser and allows components to be included based on the temperature settings
 
