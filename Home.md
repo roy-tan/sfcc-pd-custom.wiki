@@ -31,7 +31,7 @@ Table of Contents
 
 ### Custom Layouts
 * Custom - 1 Row Full Width - Layout to fill up entire screen width
-* Custom - Story - Layout for parallax effect
+* Custom - Story(#custom-story) - Layout for parallax effect
 * Display Top Visible Component - Only display the top visible component. This can be used to display a default component if other components that use targeting are not triggered.
 * Weather-based Layout - Layout which reads current temperature from location of browser and allows components to be included based on the temperature settings.
 
