@@ -9,11 +9,10 @@ Table of Contents
 
 ## List of custom components
 ### Guided Sell Assets
-* Answer
-* Submit
+* Answer - The value of the attribute to filter on. You should know the filter value upfront, use '|' sign for multiple values. Values are case sensitive.
 ### Guided Sell Layouts
-* Form
-* Question
+* Form - Starting point for the Guided Selling page. It has an optional category id field, to only search within this category
+* Question - The attribute to filter on, add new filter attributes in the json in the enum. TBD: select multiple values & Background image
  
 ### Custom Assets
 * Classified Products - Products will be displayed in tile format based on the selected classification category of the products
