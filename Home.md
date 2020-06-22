@@ -5,6 +5,7 @@ Table of Contents
   * [Guided Sell Layouts](#guided-sell-layouts)
   * [Custom Assets](#custom-assets)
   * [Custom Layouts](#custom-layouts)
+  * [Page Types](#page-types)
 * [Enhancements](#enhancements)
 
 ## List of custom components
