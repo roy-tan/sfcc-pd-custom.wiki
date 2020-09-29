@@ -1,7 +1,7 @@
 Table of Contents
 =================
 * [List of custom components](#list-of-custom-components)
-  * [Guided Selling](#guided-selling---demonstration)
+  * [Guided Selling](#guided-selling)
   * [Custom Assets](#custom-assets)
   * [Custom Layouts](#custom-layouts)
   * [Page Types](#page-types)
@@ -9,7 +9,7 @@ Table of Contents
 
 ## List of custom components
 ### Guided Selling
-[Demonstration](https://youtu.be/SJymfl9OIiM){:target="_blank" rel="noopener"}
+[Demonstration](https://youtu.be/SJymfl9OIiM)
 #### Guided Sell Assets
 * Answer - The value of the attribute to filter on. You should know the filter value upfront, use '|' sign for multiple values. Values are case sensitive.
 #### Guided Sell Layouts
