@@ -1,18 +1,19 @@
 Table of Contents
 =================
 * [List of custom components](#list-of-custom-components)
-  * Guided Selling
-  * * [Guided Sell Assets](#guided-sell-assets)
-  * * [Guided Sell Layouts](#guided-sell-layouts)
+  * Guided Selling (#guided-selling)
+  ** [Guided Sell Assets](#guided-sell-assets)
+  ** [Guided Sell Layouts](#guided-sell-layouts)
   * [Custom Assets](#custom-assets)
   * [Custom Layouts](#custom-layouts)
   * [Page Types](#page-types)
 * [Enhancements](#enhancements)
 
 ## List of custom components
-### Guided Sell Assets
+### Guided Selling - [Demonstration](https://youtu.be/SJymfl9OIiM)
+#### Guided Sell Assets
 * Answer - The value of the attribute to filter on. You should know the filter value upfront, use '|' sign for multiple values. Values are case sensitive.
-### Guided Sell Layouts
+#### Guided Sell Layouts
 * Form - Starting point for the Guided Selling page. It has an optional category id field, to only search within this category
 * Question - The attribute to filter on, add new filter attributes in the json in the enum. TBD: select multiple values & Background image
  
