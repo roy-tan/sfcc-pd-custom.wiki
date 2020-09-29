@@ -1,7 +1,7 @@
 Table of Contents
 =================
 * [List of custom components](#list-of-custom-components)
-  * [Guided Selling](#guided-selling)
+  * [Guided Selling](#guided-selling---demonstration)
   * [Custom Assets](#custom-assets)
   * [Custom Layouts](#custom-layouts)
   * [Page Types](#page-types)
