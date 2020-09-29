@@ -8,7 +8,7 @@ Table of Contents
 * [Enhancements](#enhancements)
 
 ## List of custom components
-### Guided Selling - [Demonstration](https://youtu.be/SJymfl9OIiM){:target="_blank"}
+### Guided Selling - [Demonstration](https://youtu.be/SJymfl9OIiM){:target="_blank" rel="noopener"}
 #### Guided Sell Assets
 * Answer - The value of the attribute to filter on. You should know the filter value upfront, use '|' sign for multiple values. Values are case sensitive.
 #### Guided Sell Layouts
