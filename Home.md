@@ -21,10 +21,12 @@ Table of Contents
 * Dark Scene - Component with dark background _Custom - Story_ layout for parallax effect
 * End Scene - Footer component for _Custom - Story_ layout for parallax effect
 * Image with Hotspot - Allows an image to specify a spot to display product image, price and link to product detail page
+* Image With Text - Component that includes overlay text with styles and specific vertical & horizontal position
 * HTML Code - Allows inject of raw HTML code
 * Light Scene - Component with light background for _Custom - Story_ layout for parallax effect
 * Main Banner - Banner with overlay text where alignment (left, middle, right) can be specified
 * Main Banner with multiple links - Banner with overlay text where alignment (left, middle, right) can be specified and multiple box links
+* Searchable Rich Text - Text component that allows content to be included in search index
 * Title Scene - Header component for _Custom - Story_ layout for parallax effect
 * Video - Renders a video from a MP4 url to be specified with an overlay link button
 * Youtube Video - Renders a video based on YouTube embed id
@@ -33,6 +35,7 @@ Table of Contents
 ### Custom Layouts
 * Custom - 1 Row Full Width - Layout to fill up entire screen width
 * Custom - Story - Layout for parallax effect
+* Custom Style Layout - Layout that allows background colour and spacing to be defined
 * Display Top Visible Component - Only display the top visible component. This can be used to display a default component if other components that use targeting are not triggered.
 * Weather-based Layout - Layout which reads current temperature from location of browser and allows components to be included based on the temperature settings.
 
