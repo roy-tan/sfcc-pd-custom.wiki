@@ -22,6 +22,7 @@ Table of Contents
 * End Scene - Footer component for _Custom - Story_ layout for parallax effect
 * Image with Hotspot - Allows an image to specify a spot to display product image, price and link to product detail page
 * Image With Text - Component that includes overlay text with styles and specific vertical & horizontal position
+* Image Tile - Component to just insert an image without any text required
 * HTML Code - Allows inject of raw HTML code
 * Light Scene - Component with light background for _Custom - Story_ layout for parallax effect
 * Main Banner - Banner with overlay text where alignment (left, middle, right) can be specified
