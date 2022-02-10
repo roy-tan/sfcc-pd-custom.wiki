@@ -26,6 +26,7 @@ Table of Contents
 * Light Scene - Component with light background for _Custom - Story_ layout for parallax effect
 * Main Banner - Banner with overlay text where alignment (left, middle, right) can be specified
 * Main Banner with multiple links - Banner with overlay text where alignment (left, middle, right) can be specified and multiple box links
+* Markup - Uses TinyMCE for rich text formatting such as font alignments and colours
 * Searchable Rich Text - Text component that allows content to be included in search index
 * Title Scene - Header component for _Custom - Story_ layout for parallax effect
 * Video - Renders a video from a MP4 url to be specified with an overlay link button
